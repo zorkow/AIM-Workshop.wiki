@@ -10,7 +10,7 @@ Welcome to the AIM-Workshop wiki!
 * analyze loss of semantics from author to reader
 * adding content to accessibility guide
 * determine smooth on-ramp to accessible math creation
-* prosidy
+* prosody
 
 ----
 * address unimodal bottleneck, possibly with personalization, options ("structural alt"), rule sets
